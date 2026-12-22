@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}SofTools{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- Welcome Splash Screen -->
+<div id="splash">
+    <div class="splash-logo">S</div>
+    <h1>Sof<span>Tools</span></h1>
+    <p>Smart Tools. Simpler Life.</p>
+    <div class="loader"></div>
+</div>
+
+<nav class="navbar">
+    <a href="/" class="logo">Sof<span>Tools</span></a>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/#tools">Tools</a>
+    </div>
+</nav>
+
+<main>
+{% block content %}{% endblock %}
+</main>
+
+<footer>
+    <h2>Sof<span>Tools</span></h2>
+    <p>Making digital life easier.</p>
+    <p>© 2026 SofTools. All rights reserved.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
